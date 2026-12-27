@@ -1,0 +1,11 @@
+Model Information:
+* title:	Face Layers Blender Add-on 3d Model motorcycle
+* source:	https://sketchfab.com/3d-models/face-layers-blender-add-on-3d-model-motorcycle-4de4e09bedbe483f814778b19839036c
+* author:	Split Studios (https://sketchfab.com/splitcg)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Face Layers Blender Add-on 3d Model motorcycle" (https://sketchfab.com/3d-models/face-layers-blender-add-on-3d-model-motorcycle-4de4e09bedbe483f814778b19839036c) by Split Studios (https://sketchfab.com/splitcg) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

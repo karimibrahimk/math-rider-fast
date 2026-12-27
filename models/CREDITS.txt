@@ -1,0 +1,13 @@
+Motorcycle: "Face Layers Blender Add-on 3d Model motorcycle" by Split Studios (https://sketchfab.com/splitcg),
+https://sketchfab.com/3d-models/face-layers-blender-add-on-3d-model-motorcycle-4de4e09bedbe483f814778b19839036c
+licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). Changed for the game: fitted to its
+size, wheels separated, textures resized, unused data dropped, geometry packed (tools/modelprep.mjs).
+
+Rider: "Astronaut character stylized rigged free model" by Muko_Art (https://sketchfab.com/Muko_Art),
+https://sketchfab.com/3d-models/astronaut-character-stylized-rigged-free-model-c8daa753952e454eb3c6195446751e88
+licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). Changed for the game: textures resized,
+unused data dropped, geometry packed (tools/modelprep.mjs); posed in code.
+
+Changes made by the game: the player can change the colours of the bike, the rider's suit and helmet, and the lights in
+the garage (src/gfx/look.js recolours the light areas of the two base-colour textures while drawing; the files here are
+not altered by it). The authors named above did not make or approve these colours.

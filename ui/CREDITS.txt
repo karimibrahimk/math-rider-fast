@@ -1,0 +1,35 @@
+MATH RIDER — front-end artwork and typeface
+
+Paintings
+---------
+All images in this folder were generated with Google Gemini (image generation) from the project
+owner's own account on 2026-12-23, for this game. They contain no third-party artwork. The
+full-size originals are kept outside git in assets-src/menu/; the prompts are in the owner's
+Gemini chat "Math Racing Key Art".
+
+  title.webp              title screen, landscape      (from assets-src/menu/keyart_02_title.jpeg)
+  title_portrait.webp     title screen, portrait       (from assets-src/menu/keyart_03_title_portrait.jpeg)
+  world.webp              the world map, and the picture behind loading, "turn the phone" and the start failure (from assets-src/menu/worldmap_clean.png; the sky is continued
+                          beyond the painting's edges by tools/worldmap.py)
+  cloud.webp              a cloud that drifts over the map (cut out of the same painting by tools/worldmap.py)
+  garage.webp             the garage, an empty platform  (from assets-src/menu/garage.jpeg; the bike and rider
+                          standing on it in the game are the 3D models, see ../models/CREDITS.txt)
+  ../icons/*.png          app icons: crops of the rider and bike (from assets-src/menu/keyart_01.jpeg,
+                          made by tools/icons.mjs)
+
+The first image of the series (assets-src/menu/keyart_01.jpeg, shipped only as the icons) set the style. Its prompt:
+  "Key art for a children's math racing video game, stylized 3D render like a modern animated
+  film. A friendly small astronaut-style rider in a white suit with teal stripes and a round white
+  helmet with a dark visor rides a chunky white futuristic motorbike with glowing cyan wheel rims
+  ... a bright sky city of tall warm sandstone towers with teal glass, floating green islands with
+  small trees and waterfalls, big soft cream cumulus clouds, a teal-blue sky, large golden rings
+  floating over the road, a few glowing cyan crystals. No text."
+
+The logo ("فارس الأرقام" / MATH RIDER) is not a picture: it is drawn in index.html as SVG text.
+
+Typeface
+--------
+Baloo Bhaijaan 2 — Copyright 2019 The Baloo 2 Project Authors (https://github.com/EkType/Baloo2).
+SIL Open Font License 1.1; see ../fonts/OFL.txt. Files: ../fonts/BalooBhaijaan2-arabic.woff2,
+../fonts/BalooBhaijaan2-latin.woff2 (from Google Fonts, self-hosted).
+world.webp also contains a second painting from the same Gemini account (sky and clouds only, 2026-12-23; assets-src/menu/clouds.jpeg) behind and around the map, joined by tools/worldmap.py.

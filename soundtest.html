@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>MATH RIDER — اختيار الأصوات</title>
+    <meta name="theme-color" content="#0e2f3a" />
+    <link rel="icon" href="./icons/icon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="./icons/icon-48.png" sizes="48x48" type="image/png" />
+    <link rel="apple-touch-icon" href="./icons/icon-180.png" />
+    <link rel="preload" href="./fonts/BalooBhaijaan2-arabic.woff2" as="font" type="font/woff2" crossorigin />
+    <style>
+      /* the look of the menus in index.html: the same unit --m, colours, buttons and panel */
+      @font-face { font-family: 'Baloo Bhaijaan 2'; font-weight: 400 800; font-display: swap; src: url('fonts/BalooBhaijaan2-arabic.woff2') format('woff2'); unicode-range: U+0600-06FF, U+0750-077F, U+200C-200E, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC; }
+      @font-face { font-family: 'Baloo Bhaijaan 2'; font-weight: 400 800; font-display: swap; src: url('fonts/BalooBhaijaan2-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+2000-206F; }
+      :root { --m: clamp(12px, min(1.25vw, 2.22vh), 26px); --font: 'Baloo Bhaijaan 2', 'Segoe UI', Tahoma, 'Noto Sans Arabic', sans-serif;
+        --sl: env(safe-area-inset-left, 0px); --sr: env(safe-area-inset-right, 0px); --st: env(safe-area-inset-top, 0px); --sb: env(safe-area-inset-bottom, 0px);
+        --dk: #0e2f3a; --dk2: #08222b; --cream: #fff6e0; --teal-d: #0f6f7d; --gold-d: #b96d05; --vh: 1vh; }
+      @supports (height: 1dvh) { :root { --vh: 1dvh; } }
+      html, body { margin: 0; height: 100%; overflow: hidden; background: #0b1c2c; }
+      body { box-sizing: border-box; height: calc(var(--vh) * 100); display: grid; grid-template: minmax(0, 1fr) / minmax(0, 1fr); justify-items: center; padding: calc(var(--m) * 0.7 + var(--st)) calc(var(--m) + var(--sr)) calc(var(--m) * 1.1 + var(--sb)) calc(var(--m) + var(--sl));
+        background: linear-gradient(rgba(8, 30, 40, 0.5), rgba(8, 30, 40, 0.62)), url('ui/world.webp') 24% 60% / cover no-repeat, #0b1c2c; font-family: var(--font); font-size: var(--m); line-height: 1.25; color: var(--dk); }
+      .btn { font: inherit; font-weight: 800; font-size: calc(var(--m) * 1.35); line-height: 1.2; color: #fff; text-shadow: 0 0.09em 0 rgba(8, 34, 43, 0.5); position: relative; box-sizing: border-box; background: linear-gradient(180deg, #38c5d2, #1a98a8);
+        border: calc(var(--m) * 0.2) solid var(--dk); border-radius: calc(var(--m) * 1.1); padding: calc(var(--m) * 0.5) calc(var(--m) * 1.4) calc(var(--m) * 0.42); min-height: 48px; cursor: pointer; --lip: calc(var(--m) * 0.4); --lipc: #0b5360;
+        box-shadow: inset 0 0.14em 0 rgba(255, 255, 255, 0.42), 0 var(--lip) 0 var(--lipc), 0 calc(var(--lip) + 0.2em) 0.5em rgba(8, 34, 43, 0.35); -webkit-tap-highlight-color: transparent; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+      .btn svg { width: 1.15em; height: 1.15em; flex: none; display: block; }
+      .btn.ico { display: flex; align-items: center; justify-content: center; gap: 0.5em; }
+      .btn.round { width: 48px; height: 48px; padding: 0; border-radius: 50%; display: grid; place-items: center; }
+      .btn.round svg { width: 56%; height: 56%; }
+      .btn.plain { color: var(--dk); text-shadow: none; background: #e9d9b4; --lipc: #b7a47a; font-size: calc(var(--m) * 1.1); }
+      .btn.primary, .btn.on { color: var(--dk); text-shadow: 0 0.07em 0 rgba(255, 255, 255, 0.6); background: linear-gradient(180deg, #ffe680, #ffb62e); --lipc: var(--gold-d); }
+      @media (hover: hover) { .btn:hover { filter: brightness(1.08); } }
+      .btn:active { transform: translateY(calc(var(--lip) * 0.75)); box-shadow: inset 0 0.14em 0 rgba(255, 255, 255, 0.42), 0 calc(var(--lip) * 0.25) 0 var(--lipc); }
+      .btn:focus-visible, input:focus-visible { outline: calc(var(--m) * 0.26) solid #ffe45c; outline-offset: 2px; box-shadow: 0 0 0 calc(var(--m) * 0.6) var(--dk); }
+      main { box-sizing: border-box; width: min(100%, calc(var(--m) * 76)); max-height: 100%; display: flex; flex-direction: column; overflow: hidden; background: linear-gradient(180deg, #fffaf0, #f5e4bd); border: calc(var(--m) * 0.26) solid var(--dk); border-radius: calc(var(--m) * 1.8);
+        box-shadow: 0 calc(var(--m) * 0.5) 0 var(--dk2), 0 calc(var(--m) * 1.4) calc(var(--m) * 2.4) rgba(0, 0, 0, 0.4); }
+      header { flex: none; position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: calc(var(--m) * 0.9); padding: calc(var(--m) * 0.55) calc(var(--m) * 1.1) calc(var(--m) * 0.8); background: linear-gradient(180deg, #2fb7c5, #15818f); border-bottom: calc(var(--m) * 0.24) solid var(--dk); color: var(--cream); }
+      h1 { margin: 0; font-size: calc(var(--m) * 1.9); font-weight: 800; line-height: 1.25; text-shadow: 0 0.08em 0 rgba(8, 34, 43, 0.55); }
+      #say { margin: 0; font-size: max(14px, calc(var(--m) * 1.1)); font-weight: 700; line-height: 1.35; text-shadow: 0 0.08em 0 rgba(8, 34, 43, 0.5); min-height: 1.35em; }
+      #say b { color: #ffe680; font-weight: 800; }
+      #run { position: absolute; inset: auto 0 0; height: calc(var(--m) * 0.3); background: #ffc93c; transform: scaleX(0); transform-origin: right center; }
+      #list { overflow: auto; overscroll-behavior: contain; padding: calc(var(--m) * 0.8) calc(var(--m) * 1.1) calc(var(--m) * 1.4); }
+      h2 { margin: calc(var(--m) * 0.9) 0 calc(var(--m) * 0.4); font-size: calc(var(--m) * 1.4); font-weight: 800; color: var(--teal-d); }
+      section:first-child h2 { margin-top: 0; }
+      .lines { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, max(330px, var(--m) * 23)), 1fr)); gap: calc(var(--m) * 0.55) calc(var(--m) * 0.8); }
+      .line { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: calc(var(--m) * 0.4) calc(var(--m) * 0.7) calc(var(--m) * 0.75); border-radius: calc(var(--m) * 0.9); background: rgba(255, 253, 246, 0.85); border: 2px solid rgba(14, 47, 58, 0.18); }
+      .line.now { background: #fff3a6; border-color: var(--dk); }
+      .line > span { font-size: max(14px, calc(var(--m) * 1.15)); font-weight: 700; line-height: 1.25; text-wrap: balance; }
+      .opts { display: flex; gap: 6px; flex: none; }
+      .opts .btn { width: 46px; min-height: 46px; padding: 0.15em 0 0; font-size: 19px; border-radius: 13px; border-width: 2.5px; --lip: 4px; display: grid; place-items: center; }
+      .opts .btn.none { font-size: 14px; }
+      .levels { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, max(330px, var(--m) * 30)), 1fr)); gap: calc(var(--m) * 0.3) calc(var(--m) * 2.4); }
+      .slider { display: grid; grid-template-columns: 6.2em 1fr 2.2em; align-items: center; gap: calc(var(--m) * 0.7); font-size: max(14px, calc(var(--m) * 1.2)); font-weight: 700; min-height: 44px; }
+      .slider input { width: 100%; height: 30px; accent-color: var(--teal-d); cursor: pointer; margin: 0; }
+      .slider b { direction: ltr; color: var(--teal-d); }
+      .foot { display: flex; align-items: center; justify-content: space-between; gap: calc(var(--m) * 1); flex-wrap: wrap; margin-top: calc(var(--m) * 1.1); padding-bottom: 4px; }
+      .foot p { margin: 0; font-size: max(13px, calc(var(--m) * 0.95)); font-weight: 600; }
+      @media (max-width: 600px) { header { grid-template-columns: auto minmax(0, 1fr); } #ride { grid-column: 1 / -1; } }
+    </style>
+    <script type="module" crossorigin src="./assets/soundtest-D55z3tAj.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/load-ExcqyqRp.js">
+    <link rel="modulepreload" crossorigin href="./assets/worlds-DZ_XfiA_.js">
+    <link rel="modulepreload" crossorigin href="./assets/save-C7rhfVGQ.js">
+  </head>
+  <body>
+    <main>
+      <header>
+        <button id="back" class="btn round" type="button" aria-label="رجوع"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12h14M12.5 5.5L19 12l-6.5 6.5" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div>
+          <h1>اختيار الأصوات</h1>
+          <p id="say">اضغط رقماً لتسمع صوته؛ آخر رقم تضغطه في كل سطر هو ما ستسمعه في اللعبة.</p>
+        </div>
+        <button id="ride" class="btn primary ico" type="button"></button>
+        <i id="run"></i>
+      </header>
+      <div id="list">
+        <div id="events"></div>
+        <section>
+          <h2>مستوى الصوت</h2>
+          <div id="levels" class="levels"></div>
+        </section>
+        <div class="foot">
+          <button id="reset" class="btn plain" type="button">إرجاع الأصوات الأصلية</button>
+          <p id="note" hidden>الصوت مغلق الآن في اللعبة. تفتحه من الإعدادات.</p>
+          <p>الأصوات من حِزم Kenney المجانية (ترخيص CC0).</p>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
