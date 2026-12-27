@@ -3,7 +3,7 @@
 لعبة سباق في السماء للأطفال من 6 إلى 10 سنوات: اقرأ السؤال، واختر بوابة الإجابة الصحيحة، وتعلّم الجمع والطرح والضرب والقسمة.
 تعمل في المتصفح على الكمبيوتر والهاتف، من غير تحميل ومن غير إعلانات.
 
-**العب الآن:** https://karimibrahimk.github.io/math-rider-fast/
+**العب الآن:** https://karimibrahimk.github.io/math-rider/
 
 A racing game in the sky that teaches children aged 6 to 10 to add, subtract, multiply and divide. It runs in the browser, on computers and phones (hold the phone sideways). Nothing to install, no ads; progress stays on the player's own device.
 
